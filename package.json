@@ -13,19 +13,19 @@
   },
   "dependencies": {
     "@gera2ld/tarjs": "^0.3.1",
-    "@zip.js/zip.js": "^2.25.1",
+    "@zip.js/zip.js": "^2.27.0",
     "bootstrap": "^5.3.9",
     "bootstrap-icons": "^1.13.2",
-    "marked": "^18.4.1",
+    "marked": "^18.4.2",
     "pako": "^3.0.3",
     "react": "^19.3.0",
     "react-dom": "^19.3.1",
-    "sass": "^1.109.0"
+    "sass": "^2.2.0"
   },
   "devDependencies": {
-    "@playwright/test": "^1.66.0",
+    "@playwright/test": "^1.66.1",
     "@types/node": "^26.6.12",
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react-swc": "^4.3.3",
     "eslint": "^9.39.5",
@@ -33,6 +33,6 @@
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-refresh": "^0.5.8",
     "http-server": "^14.1.1",
-    "vite": "^8.4.2"
+    "vite": "^8.4.4"
   }
 }
